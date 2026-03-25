@@ -1,0 +1,26 @@
+cover_image:
+  type: upload
+  default: ""
+  refresh: true
+
+# ISO-8601 datetime (UTC) after which the overlay will start showing.
+# Example: "2026-04-01T08:00:00Z"
+# Leave empty to disable.
+trigger_after:
+  type: string
+  default: ""
+  refresh: true
+
+display_seconds:
+  type: integer
+  default: 5
+  min: 0
+
+dismiss_on_clicks:
+  type: integer
+  default: 3
+  min: 0
+
+background_color:
+  type: string
+  default: "#000000"
